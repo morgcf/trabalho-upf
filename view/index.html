@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>F1 Experience - Eventos</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilo.css">
+    <script src="js/index.js"></script>
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+<header>
+    <nav class="navbar navbar-expand-lg bg-dark py-3">
+        <div class="container">
+            <a class="navbar-brand fst-italic" href="index.html">F1 EVENTS</a>
+            <button class="navbar-toggler btn-outline-light" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#menuPrincipal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Grid de Largada</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cadastrar_evento.html">Novo Evento</a></li>
+                    <li class="nav-item"><a class="nav-link" href="fazer_inscricao.html">Inscrições</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre</a></li>
+                </ul>
+
+                <form class="d-flex" role="search" onsubmit="return false;">
+                    <input id="campo-pesquisa" class="form-control me-2 rounded-pill" type="search" placeholder="Buscar piloto ou pista...">
+                    <button class="btn btn-outline-light rounded-pill" type="button" id="btn-limpar-pesquisa">X</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main class="flex-grow-1">
+    <section class="banner">
+        <div class="container text-center">
+            <h1 class="text-white display-4">TEMPORADA 2025</h1>
+            <h2 class="text-white h4 fst-italic mt-3">Sinta a adrenalina da F1.</h2>
+        </div>
+    </section>
+
+    <div class="container mt-4 mb-3 d-flex justify-content-between align-items-center flex-wrap">
+        <h2 class="titulo">PRÓXIMOS GPs E EVENTOS</h2>
+        <select id="ordenar-eventos" class="form-select w-auto mt-2">
+            <option value="data-asc">Data mais próxima</option>
+            <option value="data-desc">Data mais distante</option>
+            <option value="titulo-asc">A-Z (Nome)</option>
+            <option value="titulo-desc">Z-A (Nome)</option>
+        </select>
+    </div>
+
+    <section class="container mb-5">
+        <div class="row g-4" id="lista-eventos">
+
+            <div class="col-12 col-md-4">
+                <div class="card coluna-evento" data-id="1" data-titulo="GP de Interlagos 2025" data-inicio="2025-11-14T08:00:00">
+                    <div class="card-body">
+                        <img src="https://placehold.co/600x400/e10600/FFF?text=INTERLAGOS+GP" class="img-fluid rounded mb-3 w-100" alt="Pista">
+                        <h4 class="fw-bold card-title">GP de Interlagos 2025</h4>
+                        <p class="text-muted small">São Paulo - Brasil</p>
+                        <p>A corrida mais aguardada no templo do automobilismo.</p>
+                        <p class="fw-bold text-danger" data-contador="2025-11-14T08:00:00"></p>
+                        <div class="d-flex justify-content-between pt-2">
+                            <button class="btn btn-sm btn-outline-secondary btn-favorito">Paddock</button>
+                            <a href="fazer_inscricao.html" class="btn btn-sm btn-f1">Inscrever-se</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="card coluna-evento" data-id="2" data-titulo="Workshop Mecânica Ferrari" data-inicio="2025-10-10T14:00:00">
+                    <div class="card-body">
+                        <img src="https://placehold.co/600x400/15151e/FFF?text=MECANICA+FERRARI" class="img-fluid rounded mb-3 w-100" alt="Mecanica">
+                        <h4 class="fw-bold card-title">Workshop Mecânica</h4>
+                        <p class="text-muted small">Maranello (Online)</p>
+                        <p>Aprenda segredos de engenharia com a Scuderia.</p>
+                        <p class="fw-bold text-danger" data-contador="2025-10-10T14:00:00"></p>
+                        <div class="d-flex justify-content-between pt-2">
+                            <button class="btn btn-sm btn-outline-secondary btn-favorito">Paddock</button>
+                            <a href="fazer_inscricao.html" class="btn btn-sm btn-f1">Inscrever-se</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+             <div class="col-12 col-md-4">
+                 <div class="card coluna-evento" data-id="3" data-titulo="Palestra Lewis Hamilton" data-inicio="2025-12-05T19:00:00">
+                    <div class="card-body">
+                        <img src="https://placehold.co/600x400/440044/FFF?text=LEWIS+HAMILTON" class="img-fluid rounded mb-3 w-100" alt="Lewis">
+                        <h4 class="fw-bold card-title">Palestra: L. Hamilton</h4>
+                        <p class="text-muted small">Londres - UK</p>
+                        <p>Superação e foco com o heptacampeão mundial.</p>
+                        <p class="fw-bold text-danger" data-contador="2025-12-05T19:00:00"></p>
+                        <div class="d-flex justify-content-between pt-2">
+                            <button class="btn btn-sm btn-outline-secondary btn-favorito">Paddock</button>
+                            <a href="fazer_inscricao.html" class="btn btn-sm btn-f1">Inscrever-se</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+             <div class="col-12 col-md-4">
+                <div class="card coluna-evento" data-id="4" data-titulo="Simulador Red Bull" data-inicio="2025-09-20T10:00:00">
+                    <div class="card-body">
+                        <img src="https://placehold.co/600x400/000044/FFF?text=RED+BULL+SIM" class="img-fluid rounded mb-3 w-100" alt="RedBull">
+                        <h4 class="fw-bold card-title">Simulador Red Bull</h4>
+                        <p class="text-muted small">Shopping Eldorado - SP</p>
+                        <p>Experiência imersiva no cockpit oficial RB19.</p>
+                        <p class="fw-bold text-danger" data-contador="2025-09-20T10:00:00"></p>
+                        <div class="d-flex justify-content-between pt-2">
+                            <button class="btn btn-sm btn-outline-secondary btn-favorito">Paddock</button>
+                            <a href="fazer_inscricao.html" class="btn btn-sm btn-f1">Inscrever-se</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+</main>
+
+<footer class="text-white py-4 text-center">
+    <p class="mb-0">© 2025 F1 Experience Eventos - Desenvolvido para a pista.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

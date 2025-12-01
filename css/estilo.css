@@ -1,0 +1,205 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,800;1,600;1,800&family=Roboto:wght@300;400;500&display=swap');
+
+:root {
+    --vermelho-f1: #e10600;
+    --vermelho-escuro: #9e0400;
+    --gradiente-vermelho: linear-gradient(135deg, var(--vermelho-f1), var(--vermelho-escuro));
+    --preto-fundo: #0a0a0f;
+    --preto-carbono: #15151e;
+    --cinza-metal: #2c2c36;
+    --branco: #ffffff;
+    --texto-claro: #e0e0e0;
+    --vidro-escuro: rgba(21, 21, 30, 0.85);
+    --sombra-suave: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+    --borda-vidro: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+body {
+    margin: 0;
+    background: radial-gradient(circle at center, #1a1a24 0%, var(--preto-fundo) 100%);
+    font-family: 'Roboto', sans-serif;
+    color: var(--texto-claro);
+}
+
+h1, h2, h3, h4, h5, h6, .navbar-brand, .btn {
+    font-family: 'Montserrat', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+h1.display-4, h1.display-5 {
+    font-weight: 800;
+    font-style: italic;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.bg-dark {
+    background-color: rgba(10, 10, 15, 0.95) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 2px solid var(--vermelho-f1);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+nav .navbar-brand {
+    color: var(--branco);
+    font-weight: 800;
+    font-style: italic;
+    font-size: 1.5rem;
+}
+
+nav .nav-link {
+    color: var(--texto-claro) !important;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+nav .nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 5px;
+    left: 0;
+    background-color: var(--vermelho-f1);
+    transition: width 0.3s ease;
+}
+
+nav .nav-link:hover::after,
+nav .nav-link.active::after {
+    width: 100%;
+}
+
+nav .nav-link:hover, nav .nav-link.active {
+    color: var(--branco) !important;
+}
+
+main .banner {
+    background-image: linear-gradient(rgba(0,0,0,0.3), rgba(10,10,15,0.9)), url('../img/f1_bg.jpg'); 
+    background-size: cover;
+    background-position: center 30%;
+    height: 450px;
+    display: flex;
+    align-items: center;
+    border-bottom: 4px solid var(--vermelho-f1);
+    box-shadow: inset 0 -20px 30px -10px var(--preto-fundo);
+}
+
+.titulo {
+    color: var(--branco);
+    margin-top: 30px;
+    border-left: 8px solid var(--vermelho-f1);
+    padding-left: 20px;
+    font-weight: 800;
+    font-style: italic;
+}
+
+main .card {
+    background: var(--vidro-escuro);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: var(--borda-vidro);
+    border-radius: 12px;
+    box-shadow: var(--sombra-suave);
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+main .card:hover {
+    transform: translateY(-7px);
+    border-color: var(--vermelho-f1);
+    box-shadow: 0 12px 40px rgba(225, 6, 0, 0.15);
+}
+
+main .card-body {
+    padding: 1.5rem;
+}
+
+.card-title, h4.fw-bold {
+    color: var(--branco);
+    font-weight: 700;
+}
+
+.text-muted.small {
+    color: #aaa !important;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn {
+    border-radius: 50px;
+    padding: 8px 24px;
+    font-weight: 700;
+    font-style: italic;
+    transition: all 0.3s ease;
+}
+
+.btn-f1 {
+    background: var(--gradiente-vermelho);
+    color: white;
+    border: none;
+    box-shadow: 0 4px 15px rgba(225, 6, 0, 0.4);
+}
+
+.btn-f1:hover {
+    background: linear-gradient(135deg, var(--vermelho-escuro), var(--vermelho-f1));
+    color: white;
+    box-shadow: 0 6px 20px rgba(225, 6, 0, 0.6);
+    transform: scale(1.02);
+}
+
+.btn-outline-secondary {
+    color: #aaa;
+    border-color: #555;
+}
+.btn-outline-secondary:hover, .btn-outline-secondary.btn-warning {
+    background-color: #ffcc00;
+    border-color: #ffcc00;
+    color: var(--preto-fundo);
+    box-shadow: 0 0 15px rgba(255, 204, 0, 0.5);
+}
+
+#container_formulario, .container.bg-white, .container.p-4.rounded {
+    background: var(--vidro-escuro) !important;
+    backdrop-filter: blur(12px);
+    border: var(--borda-vidro);
+    box-shadow: var(--sombra-suave);
+    color: var(--texto-claro);
+}
+
+.form-control, .form-select {
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: var(--branco);
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.form-control:focus, .form-select:focus {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-color: var(--vermelho-f1);
+    box-shadow: 0 0 0 0.25rem rgba(225, 6, 0, 0.25);
+    color: var(--branco);
+}
+
+.form-label {
+    color: var(--texto-claro);
+    font-weight: 600;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.9rem;
+}
+
+footer {
+    background-color: var(--preto-carbono) !important;
+    border-top: 3px solid var(--vermelho-f1);
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.list-group-item.bg-transparent {
+    border-color: rgba(255,255,255,0.1);
+    color: var(--texto-claro);
+    font-weight: 500;
+}
